@@ -14,3 +14,11 @@ Place the volume icon (`.VolumeIcon.icns`), background (`CD_window.tiff`) and `3
 
     make progress    # translated vs. remaining methods
     make -j8         # build the app
+
+
+---
+
+## Contact
+
+- Email: quatricsoftware@gmail.com
+- Discord: https://discord.gg/GDsUqK498S
